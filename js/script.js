@@ -20,14 +20,15 @@ function retirerLesClasses()
 //=================================================================
 function exemple1()
 {
-	retirerLesClasses();
+	retirerLesClasses(); //Efface les anciennes cartes
 
-	let lesCartes = document.getElementsByTagName("li");
+	let lesCartes = document.getElementsByTagName("li"); //Récupère les six cartes dans ton HTML
 
 	// Modifier le code pour appliquer le changement pour toutes les cartes
 	// Il faut utiliser une boucle avec un index 
-	for(let i = 0; i < lesCartes.length; i++){
-		lesCartes[0].className = "coeur13";
+	for(let i = 0; i < lesCartes.length; i++){ //Continue jusqu'à la dernière carte
+		//lesCartes[0].className = "coeur13";
+		lesCartes[i].className = "coeur13"; //Affiche le roi de cœur
 	}
 }
 
