@@ -40,7 +40,7 @@ function exemple2()
 	let lesCartes = document.getElementsByTagName("li");
 
 	for(let i = 0; i < lesCartes.length; i++){
-		
+		lesCartes[i].className = "pique" + (i + 1);
 	}
 }
 
